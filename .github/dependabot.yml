@@ -1,0 +1,13 @@
+# Keeps the pinned CI actions current: one grouped PR a month, titled so the
+# Conventional Commits check passes and no release is cut.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    commit-message:
+      prefix: ci
+    groups:
+      actions:
+        patterns: ["*"]
