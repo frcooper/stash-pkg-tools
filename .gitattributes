@@ -1,0 +1,6 @@
+# LF in the repository and in every checkout, so Windows and WSL see the same files.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.ico binary
+*.zip binary
