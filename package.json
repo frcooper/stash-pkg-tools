@@ -1,6 +1,6 @@
 {
   "name": "stash-pkg-tools",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "description": "Validate, build, version-check and tag Stash plugin, theme and scraper sources",
   "private": true,
   "type": "module",
@@ -22,7 +22,7 @@
   ],
   "dependencies": {
     "fflate": "0.8.3",
-    "semver": "7.8.5",
+    "semver": "7.8.6",
     "yaml": "2.9.1"
   }
 }
