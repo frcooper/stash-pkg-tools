@@ -1,0 +1,19 @@
+[
+  {
+    "id": "Dark",
+    "name": "Dark",
+    "version": "0.1.0",
+    "date": "2026-01-01 12:00:00",
+    "path": "Dark.zip",
+    "metadata": {
+      "description": "A dark theme",
+      "commit": "56aab7f"
+    },
+    "files": {
+      "Dark.yml": "name: Dark\ndescription: >-\n  A dark\n  theme\nversion: 0.1.0\nui:\n  css:\n    - dark.css\n",
+      "README.md": "# X\n\n## Use case\n\nTests.\n\n## Requirements and configuration\n\nNone.\n",
+      "dark.css": ":root { --stash-bg: #000; }\n",
+      "CHANGELOG.md": "# Changelog\n## 0.1.0\n\n- Add Dark\n"
+    }
+  }
+]
