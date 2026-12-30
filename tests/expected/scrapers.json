@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Site",
+    "name": "Site",
+    "version": "2.1.0",
+    "date": "2026-01-01 12:00:00",
+    "path": "Site.zip",
+    "metadata": {
+      "commit": "9289808"
+    },
+    "files": {
+      "CHANGELOG.md": "# Changelog\n\n## 2.1.0\n\n- By hand.\n",
+      "README.md": "# X\n\n## Use case\n\nTests.\n\n## Requirements and configuration\n\nNone.\n",
+      "Site.yml": "name: Site\nsceneByURL:\n  - action: scrapeXPath\n    url:\n      - example.com\n    scraper: s\nxPathScrapers:\n  s:\n    scene:\n      Title: //h1\n"
+    }
+  }
+]

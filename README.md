@@ -94,4 +94,6 @@ Each package has its own version, and nobody writes it by hand:
 
 ## Releasing a change to the tooling
 
+`npm test` runs the CLI in throwaway repos and compares what it builds with `tests/expected/`; CI runs it on pull requests. If a change is meant to alter the output, rewrite those files with `UPDATE_EXPECTED=1 npm test` and review the diff.
+
 Tag a new version (`v1.0.1`, `v1.1.0`, ...) and bump both the `devDependencies` ref and the workflow `@ref` in each package repo. The output of `build` should stay byte-identical unless the change is meant to alter it.

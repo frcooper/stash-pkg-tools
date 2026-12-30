@@ -1,0 +1,40 @@
+[
+  {
+    "id": "Alpha",
+    "name": "Alpha",
+    "version": "1.1.0",
+    "date": "2026-01-03 12:00:00",
+    "path": "Alpha.zip",
+    "metadata": {
+      "description": "A Alpha",
+      "url": "https://example.com/alpha",
+      "commit": "b2a6f9d"
+    },
+    "files": {
+      "Alpha.yml": "name: Alpha\ndescription: A Alpha\nversion: 1.1.0\nurl: https://example.com/alpha\nui:\n  javascript:\n    - main.js\n",
+      "CHANGELOG.md": "# Changelog\n\n## 1.1.0\n\n- Count once\n- Counts more.\n- Faster.\n\n## 1.0.0\n\n- By hand.\n",
+      "README.md": "# X\n\n## Use case\n\nTests.\n\n## Requirements and configuration\n\nNone.\n",
+      "main.js": "console.log(4);\n"
+    }
+  },
+  {
+    "id": "Beta",
+    "name": "Beta",
+    "version": "0.1.0",
+    "date": "2026-01-01 12:00:00",
+    "path": "Beta.zip",
+    "metadata": {
+      "description": "A Beta",
+      "commit": "496d58b"
+    },
+    "requires": [
+      "Alpha"
+    ],
+    "files": {
+      "Beta.yml": "# requires: Alpha\nname: Beta\ndescription: A Beta\nversion: 0.1.0\nui:\n  javascript:\n    - main.js\n",
+      "README.md": "# X\n\n## Use case\n\nTests.\n\n## Requirements and configuration\n\nNone.\n\nMore.\n",
+      "main.js": "console.log(2);\n",
+      "CHANGELOG.md": "# Changelog\n## 0.1.0\n\n- Add both\n"
+    }
+  }
+]
